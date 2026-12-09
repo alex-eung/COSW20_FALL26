@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Dongle&family=Huninn&display=swap');
+
+h1, .subtitle{
+  font-family: "Huninn", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #ffffff;
+}
+
+body{
+  background-color: #131416;
+}
+
+table {
+  border-collapse: collapse; 
+  width: 100%;
+}
+
+.subtitle{
+  padding: 10px;
+}
+
+tr[class="read"] {
+  background-image: linear-gradient(to right, #6fc98d, #ffffff);
+}
+
+tr[class="to-read"] {
+  background-image: linear-gradient(to right, #8DD4F7, #ffffff);
+}
+
+tr[class="in-progress"] {
+  background-image: linear-gradient(to right, #9381ff, #ffffff);
+}
+
+span {
+  display: inline-block;
+}
+
+span[class="status"],
+span[class^="rate"] {
+  height: 1.5em;
+  width: 7em;
+  padding: 2px 6px;
+}
+
+tr[class="to-read"] span[class="status"] {
+  border: 2px solid #214f66;
+  border-radius: 10px;
+  text-align: center;
+  background-image: linear-gradient(#A9DEF9, #62929E);
+}
+
+tr[class="read"] span[class="status"] {
+  border: 2px solid #032607;
+  border-radius: 10px;
+  text-align: center;
+  background-image: linear-gradient(#C6FBCC, #50C878);
+}
+
+tr[class="in-progress"] span[class="status"] {
+  border: 2px solid #562363;
+  border-radius: 10px;
+  text-align: center;
+  background-image: linear-gradient(#b8b8ff, #9381ff);
+}
+
+span[class^="rate"] > span {
+  border: 1px solid #2a1747;
+  border-radius: 50%;
+  margin: 2px;
+  height: 14px;
+  width: 14px;
+  background-color: #ffffff;
+}
+
+span[class~="one"] :first-child {
+  background-image: linear-gradient(#b4ec99, #25b13d);
+}
+
+span[class~="two"] :nth-child(-n + 2) {
+  background-image: linear-gradient(#b4ec99, #25b13d);
+}
+
+span[class~="three"] span {
+  background-image: linear-gradient(#b4ec99, #25b13d);
+}
+
+th{
+  font-size: 1.6em;
+  font-family: "Dongle", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 0.03em;
+  background-color: #131416;
+  color: #ffffff;
+}
+
+tbody {
+  border-left: 1px solid #131416;
+  border-bottom: 1px solid #131416;
+  border-right: 1px solid #131416;
+}
+
+thead {
+ 
+  border-top: 1px solid #ffffff;
+ 
+}
+
+td {
+  font-family: "Dongle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1.3em;
+  padding: 10px;
+  text-align: center;
+}
+

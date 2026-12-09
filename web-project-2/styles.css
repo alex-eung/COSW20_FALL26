@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Dongle&family=Huninn&display=swap');
+*{
+  box-sizing: border-box;
+}
+
+body{
+  background-color: #EBCFB2;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.sections ul{
+  font-family: "Dongle", sans-serif;
+  font-style: normal;
+  list-style-type: none;
+  font-size: 30px;
+  
+}
+
+.sections li{
+  padding: 0px 5px 0px 5px;
+  margin-bottom: 15px;
+}
+
+h1{
+  font-family: "Huninn", sans-serif;
+  font-style: normal;
+}
+
+h2{
+  font-family: "Huninn", sans-serif;
+  font-style: normal;
+  padding: 0px 30px 0px 30px;
+  font-size: 25px;
+  justify-content: center;
+  align-items: center;
+}
+
+p{
+  font-family: "Dongle", sans-serif;
+  font-style: normal;
+  text-indent: 10px;
+  font-size: 25px;
+}
+
+.note {
+  font-size: 25px;
+}
+
+.sections {
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  border-radius: 4px;
+  gap: 5px;
+  box-shadow: 1px 1px 20px rgba(0,0,0,0.5)
+}
+
+.introduction{
+  flex: 1 1 100%;
+  background-color: #befdeb;
+  border-radius: 10px;
+}
+
+.setup{
+  flex: 1 1 250px;
+  background-color: #e9f394;
+  border-radius: 10px;
+}
+
+.players-turn{
+  flex: 1 1 250px;
+  background-color: #879edb;
+  border-radius: 10px;
+}
+
+.dealers-turn{
+  flex: 1 1 250px;
+  background-color: #c07660;
+  border-radius: 10px;
+}
+
+.payouts{
+  flex: 1 1 250px;
+  background-color: #94dd92;
+  border-radius: 10px;
+}
+
+.card-values{
+  flex: 1 1 100%;
+  background-color: #befdeb;
+  border-radius: 10px;
+}
+
+.card {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 2.5 / 3.5;
+  max-width: 500px;
+  display: flex;
+  margin: 10px;
+  padding: -15px 10px 10px 10px;
+  border-radius: 10px;
+  justify-content: space-between;
+  background-color: #25283D;
+  color: #0CCA4A;
+  box-shadow: 1px 1px 20px rgba(0,0,0,0.5)
+}
+
+#playing-cards{
+  display:flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  
+}
+
+.left{
+  align-self: flex-start;
+  
+}
+
+.right{
+  align-self: flex-end;
+  transform: rotate(180deg);
+}
+
+.middle{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-self: center;
+  justify-content: center;
+}
+
+.symbol{
+  font-size: 4em;
+}
+
+.card p {
+  font-size: 400%;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+footer {
+  font-size: 30px;
+  text-align: right;
+}

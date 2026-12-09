@@ -1,0 +1,16 @@
+* {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+h1 {
+  color: rgb(95, 160, 135);
+}
+p {
+  color: rgb(95, 160, 135);
+  font-size: 125%;
+}
+
+body {
+  text-align: center;
+  background-color: black;
+}

@@ -1,0 +1,29 @@
+@import url("https://fonts.googleapis.com/css2?family=Huninn&family=Marcellus&display=swap");
+
+* {
+  font-family: "Huninn", sans-serif;
+}
+
+body {
+  margin-left: 10%;
+  margin-right: 10%;
+  background-color: #6c9a8b;
+  color: #0f0f0f;
+}
+
+h1 {
+  font-family: "Marcellus", serif;
+}
+
+img {
+  width: 30%;
+  max-width: 100%;
+}
+
+textarea {
+  width: 40%;
+}
+
+button {
+  width: 20%;
+}

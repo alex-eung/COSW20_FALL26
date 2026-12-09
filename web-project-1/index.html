@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Insert Theme of Survey(Replace)</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+    <h1 id="title">TFT Study Group Survey</h1>
+    </header>
+    <main>
+      <img src="https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/a7b4a0c17a09d5d349c4c7328abffaa41a6b6f52-1920x1080.jpg?accountingTag=TFT&auto=format&fit=fill&q=80&w=1184" alt="tft-logo"/>
+    <p id="description">
+      <br> Welcome to the study group. Please fill out this quick survey. Discord roles provided based upon survey. 
+    </p>
+    <form method="post" action="" id="survey-form">
+      <p>
+        <label for="name" id="name-label">Name: (required)</label>
+        <input
+          type="text"
+          id="name"
+          
+          required
+          placeholder=" What do you go by?"
+        />
+      </p>
+      <p>
+        <label for="email" id="email-label">Email: (required)</label>
+        <input
+          type="email"
+          
+          id="email"
+          required
+          placeholder=" example@email.com"
+        />
+      </p>
+      <p>
+        <label for="number" id="number-label">Age: (optional)</label>
+        <input
+          type="number"
+          id="number"
+         
+          min="13"
+          max="105"
+          placeholder=" Age?"
+        />
+      </p>
+      <p>Peak Rank? <br> <select id="dropdown" name="selection">
+        <option value="select1">Platinum or Below</option>
+        <option value="select2">Emerald</option>
+        <option value="select3">Diamond</option>
+        <option value="select4">Masters</option>
+        <option value="select5">Grandmaster</option>
+        <option value="select6">Challenger</option>
+        ></option>
+      </select>
+      </p>
+      <p>Favorite lines? <br>
+        <input type="radio" id="opt1" name="radio_question" value="Option #1">
+        <label for="opt1">Reroll (1) </label><br>
+        <input type="radio" id="opt2" name="radio_question" value="Option #2">
+        <label for="opt2">Reroll (3) </label><br>
+        <input type="radio" id="opt3" name="radio_question" value="Option #3">
+        <label for="opt3">Standard Level 8</label><br>
+        <input type="radio" id="opt4" name="radio_question" value="Option #4">
+        <label for="opt4">Fast 9</label>
+      </p>
+      <p>Reason for joining? <br>
+        <input type="checkbox" id="checkbox1" name="checkbox1" value="Checkbox1">
+        <label for="checkbox1">Looking for friends.</label><br>
+        <input type="checkbox" id="checkbox2" name="checkbox2" value="Checkbox2">
+        <label for="checkbox2">Looking to improve at TFT.</label><br>
+        <input type="checkbox" id="checkbox3" name="checkbox3" value="Checkbox3">
+        <label for="checkbox3">Looking for a Double-Up partner.</label><br>
+      </p>
+      <p> Please provide TFT profile. <br>Example: <a href="https://tactics.tools/player/na/ishiko" target="_blank">https://tactics.tools/player/na/ishiko </a> <br> <textarea> </textarea> </p>
+      <button id="submit" type="submit">
+    </form>
+  </main>
+  <footer>Alexand E. Sept. 15 2026 COSW 20 Web Project 1</footer>
+  </body>
+</html>

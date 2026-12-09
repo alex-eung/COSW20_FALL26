@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playing Cards</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <h1>Learning Blackjack (Twenty-One) <h1>
+  </header>
+  <section class ="sections">
+    <section class="introduction">
+        <h2>What is Blackjack? (Twenty-One)</h2>
+          <ul>
+            <li>Blackjack is a card game where the players aren't playing against each other, but rather they are playing against the dealer.</li>
+            <li>The goal is simple: the closest person to twenty-one points of card value (without going over 21) wins.</li>
+          </ul>
+          <!--
+          <p>Blackjack is a card game where the players aren't playing against each other, but rather they are playing against the dealer. 
+          <p>The goal is simple: the closest person to twenty-one points of card value (without going over 21) wins the round.</p>
+
+            <li>Blackjack is when you have exactly 21 points of card value in your hand. </li>
+            <li>However to qualify for the 150% payout you need a Natural Blackjack. </li>
+            <li>Natural Blackjack is when you have exactly 21 points of card value from only two cards. Ex. (Ace + 10 or any face card)</li>
+          -->
+    </section>
+    <section class="setup"> 
+      <h2> Setup </h2>
+        <ul>
+          <li>Each player places a bet <span class="bold">before</span> the cards are dealt.</li>
+          <li>Players receive <span class="bold">two</span> cards face-up.</li>
+          <li>The dealer receives one card face-up and one face-down.</li>
+        </ul>
+      </section>
+      <section class="players-turn">
+        <h2> Players Turn</h2>
+          
+            <ul>
+              <li><span class="bold">Hit:</span></br> Take another card to add to your total card value.</li>
+              <li><span class="bold">Stand:</span></br> Keep your current total. End your turn.</li>
+            </ul>
+          
+        </section>
+        <section class="dealers-turn">
+          <h2> Dealers Turn</h2>
+            <ul>
+              <li>Dealer <span class="bold">reveals</span> the face-down card.</li>
+              <li>Dealer must <span class="bold">hit</span> until reaching a <span class="bold">total card value of 17 or higher</span>.</li>
+              <li>In some places, dealers are allowed to hit on a soft 17. <span class="bold">(Ace + 6)</span></li>
+              <li>If the dealer <span class="bold">bust (goes over 21)</span>, all remaining players win.</li>
+            </ul>
+        </section>
+        <section class="payouts">    
+          <h2> Payouts:</h2>
+            <ul>
+              <li><span class="bold">Win:</span></br> Paid <span class="bold">100%</span> value of bet.</li>
+              <li><span class="bold">Tie:</span></br> Your bet is <span class="bold"> returned</span>.</li>
+              <li><span class="bold">Lose:</span></br> Dealer <span class="bold">collects</span> your bet.</li>
+              <li><span class="bold">Blackjack:</span></br> Paid <span class="bold">150%</span> value of bet.</li>
+              <section class="note">
+                <li><span class="bold">Note:</span></br> In order to <span class="bold">qualify</span> for the <span class="bold">blackjack payout:</span> 
+                <li>You need to have <span class="bold">exactly 21 points</span> of card value from <span class="bold">only two cards</span>.</li>
+              </section>
+            </ul>
+        </section>
+        <section class="card-values">    
+          <h2> Card Values</h2>
+           <ul>
+              <li><span class="bold">Numbered Cards: (2 - 10)</span></br> The value of the card is equal to the number associated with the card.</li>
+              <li><span class="bold">Face Cards: (Kings, Queens, Jacks)</span></br> The value of the card is equal to 10.</li>
+              <li><span class="bold">Aces:</span></br> The value of the card is equal to 1 or 11.</li>
+            </ul>
+        </section>  
+      </section>
+<main id="playing-cards"> 
+  <section class="card">
+    <section class="left">
+      <p>4 &spades;</p>
+    </section>
+    <section class="middle">
+      <p><span class="symbol">&spades;</span></p>
+    </section>
+    <section class="right">
+      <p>4 &spades;</p>
+    </section>
+  </section>
+  <section class="card">
+    <section class="left">
+      <p>Q &diams;</p>
+    </section>
+    <section class="middle">
+      <p><span class="symbol">&diams;</span></p>
+    </section>
+    <section class="right">
+      <p>Q &diams;</p>
+    </section>
+  </section>
+  <section class="card">
+    <section class="left">
+      <p>A &clubs;</p>
+    </section>
+    <section class="middle">
+      <p><span class="symbol">&clubs;</span></p>
+    </section>
+    <section class="right">
+      <p>A &clubs;</p>
+    </section>
+  </section>
+</main>
+</body>
+<footer class="footer">
+  <p>&copy | Alexand Eung | COSW20 | 10/11/26 |</p>
+</footer>
+</html>

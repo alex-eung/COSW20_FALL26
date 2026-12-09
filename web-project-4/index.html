@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Technical Documentation Page</title>
+    <link rel="stylesheet" href="styles.css" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css">
+  </head>
+
+  <body>
+
+  <nav class="menu id="navbar">
+      <header class="menu-label">Bulma</header>
+        <ul class="menu-list">
+          <li>
+            <a class="nav-link" href="#overview">Overview</a>
+            <ul>
+              <li><a href="#requirements">Requirements</a></li>
+              <li><a href="#install">Install</a></li>
+            </ul>
+          </li>
+          <li> <a class="nav-link" href="#features">Features</a>
+            <ul>
+              <li><a href="#css_variable">CSS Variables</a></li>
+              <li><a href="#color_palette">Color Palette</a></li>
+            </ul>
+          </li>
+        </ul>
+
+          <ul class="menu-list">
+            <li>
+              <a class="nav-link" href="#modifiers">Modifiers</a>
+              <ul>
+                <li><a href="#mod-colors">Colors</a></li>
+                <li><a href="#mod-sizes">Sizes</a></li>
+                <li><a href="#mod-state">State</a></li>
+              </ul>
+            </li>
+            <ul class="menu-list">
+              <li>
+                <a class="nav-link" href="#css_helpers">CSS Helpers</a>
+                <ul>
+                  <li><a href="#text_color">Text Color</a></li>
+                  <li><a href="#background_color">Background Color</a></li>
+                </ul>
+            </li>
+          <ul class="menu-list">
+            <li>
+              <a class="nav-link" href="#css_library">CSS Library</a>
+              <ul>
+                <li><a href="#elements">Elements</a></li>
+                <li><a href="#components">Components</a></li>
+                <li><a href="#layout">Layout</a></li>
+              </ul>
+          </li>
+          <ul class="menu-list"> 
+            <li>
+              <a class="nav-link" href="#responsiveness">Responsiveness</a>
+              <ul>
+                <li><a href="#mobile_first">Mobile First</a></li>
+                <li><a href="#screen_sizes">Screen Sizes</a></li>
+              </ul>
+            </li>
+  </nav>
+
+  <main id="main-doc">
+    <section class="main-section" id="overview">
+      <header><h1 class="overview title is-2">Overview</h1></header>
+        <hr>
+        <p class="summary block">Bulma is a modern lightweight CSS library. It only requires one CSS page.</p>
+        
+        <p id="requirements" class="subtitle block">The only requirements to use Bulma is that you have:</p> 
+        <p><code>&lt!DOCTYPE html&gt</code></p>
+        <p class="block"><code>&ltmeta name="viewport" content="width=device-width, initial-scale=1"&gt</code></p>
+        
+        <p id="install" class="subtitle block">How to install Bulma via import (CDN).</p>
+        <p>Add this to your HTML file:</p>
+        <p class="block"><code> &ltlink rel="stylesheet" href="styles.css" href="https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"&gt </code></p>
+        <p>Add this to your CSS file:</p>
+        <p class="block"><code> @import "https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css"; </code></p>
+        <hr>
+      
+    </section>
+    <section class="main-section" id="features">
+      <header class="title is-2">Features</header>
+      <hr>
+        <li id="css_variables" class="subtitle">CSS Variables</li>
+          <p>Bulma already has predetermined CSS variables that are built into their framework.</p>
+          <p>By default, if you decide not to style anything-- Bulma will style it for you based on their framework.
+          <p>So you can choose between using their default variables </p>
+          <p>Or creating custom ones that will override the default Bulma framework. </p>
+      <hr>
+        <li id="color_palette" class="subtitle">Color Palette</li>
+            <p class="block">Bulma has 7 default colors.</p>
+            <section class="grid">
+              <code>text</code>
+              <p class="cell has-background-grey"></p>
+              <code>link</code>
+              <p class="cell has-background-link"><p>
+              <code>primary</code>
+              <p class="cell has-background-primary"><p>
+              <code>info</code>
+              <p class="cell has-background-info"><p>
+              <code>success</code>
+              <p class="cell has-background-success"><p>
+              <code>warning</code>
+              <p class="cell has-background-warning"><p>
+              <code>danger</code>
+              <p class="cell has-background-danger"><p>
+            </section>
+            <p>Based on those colors, Bulma will create a collection CSS variables to act as a color palette. </p>
+            <p>You can change these colors by hard-coding them into the root selector like you would if you were creating your own color scheme.           
+<pre>:root {
+  --bulma-primary-h: 113deg;
+  --bulma-primary-s: 53%;
+  --bulma-primary-l: 72%;
+}</pre>
+            
+            <p>Bulma also creates 21 shades for each color based around <strong>lightness</strong>.
+            <p>Based on incerments of 5 starting from 0 going up until 100.</p>
+            <br>
+            <p>Bulma also generates <code>-soft</code> and <code>-bold</code> colors based on whether you have dark mode or light mode enabled.</p>
+            <p>Soft colors have little contrast with the background and are meant to be muted / blend in.</p>
+            <p>Bold colors are meant to clash with the background and be strong / distinct.</p>
+            <p>Lastly, Bulma has an <code>-invert</code> variable that will invert the colors for you.
+        <hr>
+    </section>
+    <section class="main-section" id="modifiers">
+      <header class="modifiers title is-2">Modifiers</header>
+      <hr>
+          <p class="subtitle is-4">Colors</p>
+            <p>In Bulma, there are <code>snippets of code</code> that are predefined classes for users to use to alter the <strong> color</strong>  of any element.</p>
+            <p class="block">Bulma calls these modifiers. Here are examples of those modifiers being used on a button element.</p>
+          <section class="grid" id="mod-colors">
+            <p><code>is-primary</code></p>
+            <p><button class="button is-primary cell">Button</button></p>
+            
+            <p><code>is-link</code></p>
+            <p><button class="button is-link cell">Button</button></p>
+            
+            <p><code>is-info</code></p>
+            <p><button class="button is-info cell">Button</button></p>
+            
+            <p><code>is-success</code></p>
+            <p><button class="button is-success cell">Button</button></p>
+            
+            <p><code>is-warning</code></p>
+            <p><button class="button is-warning cell">Button</button></p>
+            
+            <p><code>is-danger</code></p>
+            <p><button class="button is-danger cell">Button</button></p>
+        </section>  
+        <p class="subtitle is-4">Sizes</p>
+        <p class="block">Here are examples of those modifiers being used on a button element to change their <strong>size</strong>.</p>
+        <section class="grid" id="mod-sizes"> 
+          <p><code>is-large</code></p>
+          <p><button class="button is-large cell">Button</button></p>
+          
+          <p><code>is-medium</code></p>
+          <p><button class="button is-medium cell">Button</button></p>
+          
+          <p><code>is-small</code></p>
+          <p><button class="button is-small cell">Button</button></p>
+        </section>  
+        <p class="subtitle is-4">State</p>
+          <p class="block">Here are examples of those modifiers being used on a button element to change their <strong>style</strong> or <strong>state</strong>.</p>
+        <section class="grid" id="mod-state">   
+          <p><code>is-outlined</code></p>
+          <p><button class="button is-info is-outlined cell">Button</button></p>
+          
+          <p><code>is-loading</code></p>
+          <p><button class="button is-loading cell">Button</button></p>
+          
+          <p><code>disabled</code></p>
+          <p><button class="button cell" disabled>Button</button></p>
+        </section>  
+        <hr>
+    </section>
+    <section class="main-section" id="css_helpers">
+      <header class="title">CSS Helpers</header>
+      <hr>
+        <p id="text_color" class="subtitle">Text Color</p>
+        <p class="block">You can choose between 10 different colors:</p>
+        <section class="grid">
+          <code class="cell">has-text-white</code>
+          <p class="cell has-text-white">Hello World</p>
+
+          <code class="cell">has-text-black</code>
+          <p class="cell has-text-black">Hello World</p>
+
+          <code class="cell">has-text-light</code>
+          <p class="cell has-text-light">Hello World</p>
+
+          <code class="cell">has-text-dark</code>
+          <p class="cell has-text-dark">Hello World</p>
+
+          <code class="cell">has-text-primary</code>
+          <p class="cell has-text-primary">Hello World</p>
+
+          <code class="cell">has-text-link</code>
+          <p class="cell has-text-link">Hello World</p>
+
+          <code class="cell">has-text-info</code>
+          <p class="cell has-text-info">Hello World</p>
+
+          <code class="cell">has-text-success</code>
+          <p class="cell has-text-success">Hello World</p>
+
+          <code class="cell">has-text-warning</code>
+          <p class="cell has-text-warning">Hello World</p>
+
+          <code class="cell">has-text-danger</code>
+          <p class="cell has-text-danger">Hello World</p>
+    </section>
+    <p class="block">You can choose between 9 different shades of grey:</p>
+    <section class="grid">
+          <code class="cell">has-text-black-bis</code>
+          <p class="cell has-text-black-bis">Hello World</p>
+
+          <code class="cell">has-text-black-ter</code>
+          <p class="cell has-text-black-ter">Hello World</p>
+
+          <code class="cell">has-text-grey-darker</code>
+          <p class="cell has-text-grey-darker">Hello World</p>
+
+          <code class="cell">has-text-grey-dark</code>
+          <p class="cell has-text-grey-dark">Hello World</p>
+
+          <code class="cell">has-text-grey</code>
+          <p class="cell has-text-grey">Hello World</p>
+
+          <code class="cell">has-text-grey-light</code>
+          <p class="cell has-text-grey-light">Hello World</p>
+
+          <code class="cell">has-text-grey-lighter</code>
+          <p class="cell has-text-grey-lighter">Hello World</p>
+
+          <code class="cell">has-text-white-ter</code>
+          <p class="cell has-text-white-ter">Hello World</p>
+
+          <code class="cell">has-text-white-bis</code>
+          <p class="cell has-text-white-bis">Hello World</p>
+    </section>
+    <p class="block">You can mix and match between dark and light versions by appending <code>-dark</code> or <code>-light</code>:</p>
+    <section class="grid">
+      <code class="cell">has-text-primary-light</code>
+      <p class="cell has-text-primary-light">Hello World</p>
+
+      <code class="cell">has-text-link-light</code>
+      <p class="cell has-text-link-light">Hello World</p>
+
+      <code class="cell">has-text-info-light</code>
+      <p class="cell has-text-info-light">Hello World</p>
+
+      <code class="cell">has-text-success-light</code>
+      <p class="cell has-text-success-light">Hello World</p>
+
+      <code class="cell">has-text-warning-light</code>
+      <p class="cell has-text-warning-light">Hello World</p>
+
+      <code class="cell">has-danger-light</code>
+      <p class="cell has-danger-light">Hello World</p>
+
+      <code class="cell">has-text-primary-dark</code>
+      <p class="cell has-text-primary-dark">Hello World</p>
+
+      <code class="cell">has-text-link-dark</code>
+      <p class="cell has-text-link-dark">Hello World</p>
+
+      <code class="cell">has-text-info-dark</code>
+      <p class="cell has-text-info-dark">Hello World</p>
+
+      <code class="cell">has-text-success-dark</code>
+      <p class="cell has-text-success-dark">Hello World</p>
+
+      <code class="cell">has-text-warning-dark</code>
+      <p class="cell has-text-warning-dark">Hello World</p>
+
+      <code class="cell">has-danger-dark</code>
+      <p class="cell has-danger-dark">Hello World</p>
+    
+    </section>
+    <hr>
+    <p id="background_color" class="subtitle">Background Color</p>
+    <p class="block">You can set the background of any element to these 10 colors: </p>
+    <section class="grid">
+      <code class="cell">has-background-white</code>
+      <p class="cell has-background-white"></p>
+
+      <code class="cell">has-background-black</code>
+      <p class="cell has-background-black"></p>
+
+      <code class="cell">has-background-light</code>
+      <p class="cell has-background-light"></p>
+
+      <code class="cell">has-background-dark</code>
+      <p class="cell has-background-dark"></p>
+
+      <code class="cell">has-background-primary</code>
+      <p class="cell has-background-primary"></p>
+
+      <code class="cell">has-background-link</code>
+      <p class="cell has-background-link"></p>
+
+      <code class="cell">has-background-info</code>
+      <p class="cell has-background-info"></p>
+
+      <code class="cell">has-background-success</code>
+      <p class="cell has-background-success"></p>
+
+      <code class="cell">has-background-warning</code>
+      <p class="cell has-background-warning"></p>
+
+      <code class="cell">has-background-danger</code>
+      <p class="cell has-background-danger"></p>
+    </section>
+    <p class="block">You can set the background of any element to these 9 shades of grey:</p>
+    
+    <section class="grid">
+        <code class="cell">has-background-black-bis</code>
+          <p class="cell has-background-black-bis"></p>
+
+          <code class="cell">has-background-black-ter</code>
+          <p class="cell has-background-black-ter"></p>
+
+          <code class="cell">has-background-grey-darker</code>
+          <p class="cell has-background-grey-darker"></p>
+
+          <code class="cell">has-background-grey-dark</code>
+          <p class="cell has-background-grey-dark"></p>
+
+          <code class="cell">has-background-grey</code>
+          <p class="cell has-background-grey"></p>
+
+          <code class="cell">has-background-grey-light</code>
+          <p class="cell has-background-grey-light"></p>
+
+          <code class="cell">has-background-grey-lighter</code>
+          <p class="cell has-background-grey-lighter"></p>
+
+          <code class="cell">has-background-white-ter</code>
+          <p class="cell has-background-white-ter"></p>
+
+          <code class="cell">has-background-white-bis</code>
+          <p class="cell has-background-white-bis"></p>
+    </section>
+    <p class="block">You can mix and match between dark and light versions by appending<code>-dark</code> or <code>-light</code>:</p>
+    <section class="grid">
+      <code class="cell">has-background-primary-light</code>
+      <p class="cell has-background-primary-light"></p>
+
+      <code class="cell">has-background-link-light</code>
+      <p class="cell has-background-link-light"></p>
+
+      <code class="cell">has-background-info-light</code>
+      <p class="cell has-background-info-light"></p>
+
+      <code class="cell">has-background-success-light</code>
+      <p class="cell has-background-success-light"></p>
+
+      <code class="cell">has-background-warning-light</code>
+      <p class="cell has-background-warning-light"></p>
+
+      <code class="cell">has-danger-light</code>
+      <p class="cell has-danger-light"></p>
+
+      <code class="cell">has-background-primary-dark</code>
+      <p class="cell has-background-primary-dark"></p>
+
+      <code class="cell">has-background-link-dark</code>
+      <p class="cell has-background-link-dark"></p>
+
+      <code class="cell">has-background-info-dark</code>
+      <p class="cell has-background-info-dark"></p>
+
+      <code class="cell">has-background-success-dark</code>
+      <p class="cell has-background-success-dark"></p>
+
+      <code class="cell">has-background-warning-dark</code>
+      <p class="cell has-background-warning-dark"></p>
+
+      <code class="cell">has-danger-dark</code>
+      <p class="cell has-danger-dark"></p>
+    </section>
+    <section class="main-section" id="css_library">
+      <header class="title">CSS Library</header>
+      <hr>
+        <p id="elements" class="subtitle">Elements</p>
+          <li><strong>Block</strong> is an element that is pretty basic. <code>block</code> is used as a spacing tool to keep elements' margins aligned with one another.</li>
+            <p></p>
+          <li><strong>Box</strong> is an element used to keep things in a container. Bulma recommends using <code>box</code> on form elements to keep things neat and orderly.</li>
+          <li><strong>Delete</strong> is an element that creates an circle with an X. Presumably in combination with other elements, it would close / delete them.
+          <li><strong>Icon</strong> is an element that creates a container for an icon that can be displayed along side text.</li>
+          <li><strong>Notification</strong> displays a highlighted message or provides information as a pop-up. </li>
+          <li><strong>Progress</strong> bars creates a display that highlights a color based on the value out of the max allocated. </li>
+          <li><strong>Tag</strong> create small labels / badges for usful information.</li>
+          <hr>
+        <p id="components" class="subtitle">Components</p>
+          <li><strong>Breadcrumb</strong> is hierarchy, in the form of a naviagtion bar. As things set more specific, so should the title of breadcrumb.</li>
+          <li><strong>Dropdown</strong> creates a dropdown menu that can be used to as a container for other elements.</li>
+          <li><strong>Message</strong> creates a stylized message that displays information. </li>
+          <li><strong>Tabs</strong> are another form of a naviagtion bar. stylized based on tabs.</li>
+          <li><strong>Menu</strong> are another form of a naviagtion bar. menus can used nested lists to create another level of hierarchy and organization.</li>
+          <hr>
+        <p id="layout" class="subtitle">Layout</p>
+          <li><strong>Hero</strong> creates a large banner is displayed across the screen</li>
+          <li><strong>Grid</strong> uses the same rules as CS grid. Bulma's version of CS Grid</li>
+          <li><strong>Columns</strong> uses the same rules as Flexbox. Bulma's version of Flexbox.</li>
+    </section>
+    <hr>
+    <section class="main-section" id="responsiveness">
+      <header class="title">Responsiveness</header>
+      <hr>
+        <p id="mobile_first" class="subtitle">Mobile First Framework</p>
+          <p><strong>Bulma</strong> refers to themselves as a <strong>mobile-first framework</strong>.</p>
+          <p>Meaning that each element in Bulma is <strong>optimized</strong> for <strong>vertical reading</strong> and being <strong>mobile-first</strong>.</p>
+          <li>Columns are stacked vertically by default</li>
+          <li>Navigation menus are not sticky and are hidden when scrolling by default</li>
+          <hr>
+        <p id="screen_sizes" class="subtitle">Screen Sizes</p>
+          <li><code>mobile</code>: 768px and less</li>
+          <li><code>tablet</code>: 769px to 1023px</li>
+          <li><code>desktop</code>: 1024px to 1215px</li>
+          <li><code>widescreen</code>: 1216px to 1407px</li>
+          <li><code>fullhd</code>: 1408px and higher</li>
+          <hr>
+    </section>
+
+  </main>
+  <footer>Alexand E. Nov. 24 2026 COSW 20 Web Project 4</footer>
+  </body>
+</html>
+
